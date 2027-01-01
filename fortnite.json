@@ -1,7 +1,7 @@
 {
  "v": 1,
  "game": "fortnite",
- "updated": "2026-12-30",
+ "updated": "2027-01-01",
  "items": [
   {
    "kind": "season",
@@ -45,11 +45,11 @@
   },
   {
    "kind": "season",
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "until": "2027-03-03",
-   "it": "Un martello leggendario è in giro per la mappa ma nessuno può sollevarlo prima di 22 vittorie di fila da Infinite.",
-   "en": "A legendary hammer lies around the map but nobody can lift it before 22 Infinite wins in a row.",
-   "source": "beebom.com"
+   "it": "Il martello leggendario di Thor è già sbloccato per tutti: il 6 dicembre una squadra ha vinto 22 partite di fila. Ora basta una vittoria per sollevarlo, finché dura la propria serie.",
+   "en": "Thor's legendary hammer is already unlocked for everyone: on 6 December a squad won 22 matches in a row. Now one win is enough to lift it, as long as your own run lasts.",
+   "source": "dexerto.com"
   },
   {
    "kind": "event",
@@ -101,11 +101,19 @@
   },
   {
    "kind": "event",
-   "date": "2026-12-30",
-   "until": "2027-01-01",
-   "it": "Al 30 dicembre Epic non ha annunciato niente per Capodanno: non dare per certo un conto alla rovescia sull'isola.",
-   "en": "As of 30 December Epic has announced nothing for New Year's Eve: do not take an in-game countdown for granted.",
-   "source": "fortnite.gorilla-team.jp"
+   "date": "2026-12-31",
+   "until": "2027-01-08",
+   "it": "Capodanno a tema Signore degli Anelli: dal 31 dicembre alla mattina del 1° gennaio, a ogni ora, conto alla rovescia, fuochi e l'Occhio di Sauron sopra l'isola. È finito: parlarne al passato.",
+   "en": "New Year with a Lord of the Rings theme: from 31 December to the morning of 1 January, every hour, a countdown, fireworks and the Eye of Sauron above the island. It is over: use the past tense.",
+   "source": "timesaver.gg"
+  },
+  {
+   "kind": "update",
+   "date": "2026-12-31",
+   "until": "2027-01-08",
+   "it": "Dal 31 dicembre Sauron è un boss: chi lo batte ottiene l'Unico Anello, che rende invisibili. Epic non ha detto fino a quando resta.",
+   "en": "Since 31 December Sauron is a boss: whoever beats him earns the One Ring, which makes you invisible. Epic has not said how long he stays.",
+   "source": "islanddispatch.co.uk"
   },
   {
    "kind": "slang",
@@ -114,6 +122,14 @@
    "it": "Parole di questa stagione: «Infinite» è chi ha vinto e gira per le partite altrui, «run» la sua serie di vittorie, «Sprite» la creaturina che porti con te e perdi se ti eliminano.",
    "en": "Words of this season: an \"Infinite\" is a winner who roams other people's matches, a \"run\" is the winning streak, a \"Sprite\" is the little creature you carry and lose if you are eliminated.",
    "source": "fortnite.weirdgloop.org"
+  },
+  {
+   "kind": "people",
+   "date": "2026-12-28",
+   "until": "2027-01-31",
+   "it": "La stagione divide i giocatori: nel voto su un sito di fan, a fine dicembre, è penultima su 44 stagioni.",
+   "en": "The season splits players: in a fan site vote in late December it ranks second to last out of 44 seasons.",
+   "source": "beebom.com"
   }
  ]
 }
